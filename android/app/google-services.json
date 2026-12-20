@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "974515577622",
+    "project_id": "matchmyride-c0f4c",
+    "storage_bucket": "matchmyride-c0f4c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974515577622:android:27a801dcc48074561ce637",
+        "android_client_info": {
+          "package_name": "net.itthinkzone.matchmyride"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "974515577622-jo9mq5nf0jgbj1lckaim6jjkqmhd70kq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "net.itthinkzone.matchmyride",
+            "certificate_hash": "18294b0a8e40bdf83ef660769e6fc2da8783c41e"
+          }
+        },
+        {
+          "client_id": "974515577622-qjr9ogkhpmui4gbk2ruurv1uf1ih1hh4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "net.itthinkzone.matchmyride",
+            "certificate_hash": "c92fd13de83bd9b99d7bbf9ca9a20bc528e939b6"
+          }
+        },
+        {
+          "client_id": "974515577622-tcsjjieu00b6eoedg9pccdhnmc46nj6t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "net.itthinkzone.matchmyride",
+            "certificate_hash": "9519d133cdf85e1005470036a3b2e9ce1c1d0e90"
+          }
+        },
+        {
+          "client_id": "974515577622-4cs0ise1ffp0qnm9p8l38s4b27cm24e7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCycnZwKMjzD4W4iDBCTjF19j9y-KsVlaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "974515577622-4cs0ise1ffp0qnm9p8l38s4b27cm24e7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "974515577622-l23bumum9mia3ajr50i0khpou0548bpd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.itthinkzone.matchmyride"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

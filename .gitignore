@@ -1,0 +1,40 @@
+
+# Secrets and signing credentials
+*.jks
+*.keystore
+key.properties
+android/key.properties
+
+# Local machine configuration
+local.properties
+android/local.properties
+
+# IDE files
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Android generated files
+android/.gradle/
+android/.kotlin/
+
+# iOS generated files
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/.last_build_id
+
+# Environment files
+.env
+.env.*
+
+send_push_noitifications.dart
